@@ -1,5 +1,11 @@
 Real Rain - what's new
 
+0.6.0-beta2 (beta channel)
+- Side-window drops are brighter and glow a little, so they show at night.
+- "Show test markers" in the Side windows section: bright orange squares on every side pane, in
+  inside and outside views, to check where Real Rain thinks the glass is.
+- The log now says how far the side glass is from the camera (placement self-check).
+
 0.6.0-beta1 (beta channel)
 - Raindrops on the cockpit side windows. Many aircraft (ToLiSS too) give X-Plane's rain only to the
   windshield; Real Rain now finds the side-window glass in the aircraft's own objects (read-only,
