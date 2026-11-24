@@ -1,5 +1,9 @@
 Real Rain - what's new
 
+0.6.0-beta4 (beta channel)
+- Side-window drops look like water instead of white snow dots: almost clear, with a dark refracted
+  edge and a small glint, and a little bigger. Only the glint glows at night.
+
 0.6.0-beta3 (beta channel)
 - Side-window drops now sit on the side windows. In beta1/beta2 they ended up in the passenger cabin
   (about 27 m back), because X-Plane moved them differently from what Real Rain expected; Real Rain
