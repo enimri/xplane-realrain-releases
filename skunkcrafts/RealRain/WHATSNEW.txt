@@ -1,5 +1,11 @@
 Real Rain - what's new
 
+0.4.0
+- Now for Linux and macOS (Intel and Apple Silicon) as well as Windows.
+- Redesigned settings window: live status at the top, one-click preset buttons, ON/OFF switches with
+  short explanations, sliders that mark the speed point you're at, and a fold-away fine-tune section.
+  It now draws correctly on X-Plane 12's Vulkan and Metal renderers.
+
 0.3.0
 - Speed-based airflow: with the Realistic or Heavy preset, the force that pushes drops across the
   windshield follows your airspeed (taxi x1.0, takeoff roll x1.45, climb x1.5, cruise x1.4), eased

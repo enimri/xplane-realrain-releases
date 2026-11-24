@@ -1,3 +1,5 @@
-README.md|2208
-WHATSNEW.txt|821
-64/win.xpl|378368
+README.md|2583
+WHATSNEW.txt|1172
+64/lin.xpl|1893296
+64/mac.xpl|305048
+64/win.xpl|388608
