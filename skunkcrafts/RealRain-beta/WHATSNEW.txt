@@ -1,5 +1,10 @@
 Real Rain - what's new
 
+0.6.0-beta3 (beta channel)
+- Side-window drops now sit on the side windows. In beta1/beta2 they ended up in the passenger cabin
+  (about 27 m back), because X-Plane moved them differently from what Real Rain expected; Real Rain
+  now places every drop itself.
+
 0.6.0-beta2 (beta channel)
 - Side-window drops are brighter and glow a little, so they show at night.
 - "Show test markers" in the Side windows section: bright orange squares on every side pane, in

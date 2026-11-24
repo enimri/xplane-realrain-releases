@@ -55,12 +55,6 @@ ATTR_no_cull
 ATTR_no_shadow
 
 ANIM_begin
-ANIM_trans -200 0 0 200 0 0 -200 200 realrain/sd/x
-ANIM_trans 0 -200 0 0 200 0 -200 200 realrain/sd/y
-ANIM_trans 0 0 -200 0 0 200 -200 200 realrain/sd/z
-ANIM_rotate 0 1 0 -360 360 -360 360 realrain/sd/ry
-ANIM_rotate 0 0 1 -360 360 -360 360 realrain/sd/rz
-ANIM_rotate 1 0 0 -720 720 -720 720 realrain/sd/rx
 ANIM_begin
 ANIM_hide -100 100 realrain/sd/kind
 ANIM_show -0.5 0.5 realrain/sd/kind

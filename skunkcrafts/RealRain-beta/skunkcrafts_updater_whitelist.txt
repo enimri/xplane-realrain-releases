@@ -1,9 +1,9 @@
 README.md|4033007102
-WHATSNEW.txt|3456724306
-64/lin.xpl|883254729
-64/mac.xpl|4197972403
-64/win.xpl|3873301475
-objects/sidedrop.obj|4131640268
+WHATSNEW.txt|4139761918
+64/lin.xpl|306892946
+64/mac.xpl|601354229
+64/win.xpl|3439995166
+objects/sidedrop.obj|858006436
 objects/sidedrop.png|586814910
 objects/sidedrop_LIT.png|959214507
 objects/splash.obj|1900996874
