@@ -1,5 +1,9 @@
 Real Rain - what's new
 
+0.4.1
+- Settings window: much brighter text so every line is readable on X-Plane's grey window.
+- Settings window: the Save / Reset buttons no longer draw on top of each other.
+
 0.4.0
 - Now for Linux and macOS (Intel and Apple Silicon) as well as Windows.
 - Redesigned settings window: live status at the top, one-click preset buttons, ON/OFF switches with
