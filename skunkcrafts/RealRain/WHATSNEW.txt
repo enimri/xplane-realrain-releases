@@ -1,5 +1,9 @@
 Real Rain - what's new
 
+0.5.2
+- Twice as many ground splashes, so it looks like rain instead of a few drips (up to ~1000 at
+  once at full rain; the density slider still scales it).
+
 0.5.1
 - Ground splashes are visible now: bigger (they were smaller than a pixel from an outside camera),
   a texture size X-Plane renders correctly, and a faint glow so they show at night too.
