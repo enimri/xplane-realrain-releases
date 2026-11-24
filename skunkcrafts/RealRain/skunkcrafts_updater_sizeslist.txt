@@ -1,8 +1,8 @@
-README.md|2881
-WHATSNEW.txt|2395
-64/lin.xpl|1912544
-64/mac.xpl|323480
-64/win.xpl|402944
+README.md|3283
+WHATSNEW.txt|2826
+64/lin.xpl|1942896
+64/mac.xpl|361336
+64/win.xpl|416768
 objects/splash.obj|1842
 objects/splash.png|27826
 objects/splash_LIT.png|22946

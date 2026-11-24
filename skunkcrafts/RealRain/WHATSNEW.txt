@@ -1,5 +1,12 @@
 Real Rain - what's new
 
+0.6.0
+- Settings per aircraft. In the settings window, "Use own settings for this aircraft" keeps the
+  windshield preset, speed-based airflow, speed curve and fine-tune for that aircraft, and Real Rain
+  loads them automatically whenever you fly it. Other aircraft keep using the default settings.
+  "Back to default settings" removes them again. Outside rain, wheel spray and ground splashes stay
+  the same for every aircraft.
+
 0.5.2
 - Twice as many ground splashes, so it looks like rain instead of a few drips (up to ~1000 at
   once at full rain; the density slider still scales it).
