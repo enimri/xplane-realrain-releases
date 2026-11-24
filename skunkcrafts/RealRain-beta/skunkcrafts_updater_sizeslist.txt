@@ -1,0 +1,11 @@
+README.md|2881
+WHATSNEW.txt|2914
+64/lin.xpl|2065344
+64/mac.xpl|445752
+64/win.xpl|480256
+objects/sidedrop.obj|3194
+objects/sidedrop.png|6671
+objects/sidedrop_LIT.png|5642
+objects/splash.obj|1842
+objects/splash.png|27826
+objects/splash_LIT.png|22946
