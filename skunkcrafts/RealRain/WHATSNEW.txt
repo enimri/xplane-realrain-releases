@@ -1,5 +1,13 @@
 Real Rain - what's new
 
+0.5.0
+- Raindrop splashes on the ground: small crowns of water and ripple rings around the camera while it
+  rains, drawn with X-Plane's instancing (works on Vulkan and Metal). Toggle and density slider in the
+  settings window.
+- Outside rain visibility slider: makes X-Plane's falling rain stronger or weaker in outside views.
+- Wheel spray slider: how much spray the wheels throw up on wet ground.
+  (Both use undocumented X-Plane settings; the window shows the value X-Plane receives.)
+
 0.4.1
 - Settings window: much brighter text so every line is readable on X-Plane's grey window.
 - Settings window: the Save / Reset buttons no longer draw on top of each other.

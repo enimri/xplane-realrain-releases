@@ -14,6 +14,8 @@ Makes rain in X-Plane 12 look the way it does from a real cockpit.
   - **Heavy**: Realistic, plus more drops landing.
 - **Speed-based airflow.** With Realistic or Heavy, the force that moves drops follows your airspeed (taxi ×1.0, takeoff roll ×1.45, climb ×1.5, cruise ×1.4). It changes smoothly and is capped at ×2.0, which keeps X-Plane's drop simulation stable.
 - **Settings window** (Plugins › Real Rain › Settings window...): live airspeed, rain and airflow at the top, one-click presets, ON/OFF switches, and sliders for the speed curve (the point you're at is marked **NOW**). A fold-away fine-tune section covers drop size, drops landing, rain amount, airflow, friction, streak threshold and refraction. **Save** writes everything to `RealRain.ini`.
+- **Raindrop splashes on the ground:** small crowns of water and expanding ripples around the camera while it rains, with a density slider.
+- **Outside rain visibility** and **wheel spray** sliders, to make X-Plane's falling rain and the spray from your wheels stronger or weaker in outside views.
 - **Windows, macOS (Intel and Apple Silicon) and Linux.**
 - X-Plane's own values are restored when you quit or turn the plugin off.
 
