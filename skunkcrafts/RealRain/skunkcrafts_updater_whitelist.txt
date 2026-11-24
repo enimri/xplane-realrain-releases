@@ -1,7 +1,8 @@
 README.md|4033007102
-WHATSNEW.txt|3474484695
-64/lin.xpl|3850985772
-64/mac.xpl|3140910092
-64/win.xpl|2837406559
-objects/splash.obj|2341938348
-objects/splash.png|3010761490
+WHATSNEW.txt|746378001
+64/lin.xpl|1477010557
+64/mac.xpl|367083371
+64/win.xpl|1620441052
+objects/splash.obj|1900996874
+objects/splash.png|4072462317
+objects/splash_LIT.png|1313480244

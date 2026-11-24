@@ -1,5 +1,11 @@
 Real Rain - what's new
 
+0.5.1
+- Ground splashes are visible now: bigger (they were smaller than a pixel from an outside camera),
+  a texture size X-Plane renders correctly, and a faint glow so they show at night too.
+- Updates no longer delete your RealRain.ini. (The Skunkcrafts blacklist deletes the files it lists;
+  0.5.0 listed RealRain.ini there. If yours is gone, Save in the settings window writes a new one.)
+
 0.5.0
 - Raindrop splashes on the ground: small crowns of water and ripple rings around the camera while it
   rains, drawn with X-Plane's instancing (works on Vulkan and Metal). Toggle and density slider in the
