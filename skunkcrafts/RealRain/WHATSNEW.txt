@@ -1,0 +1,14 @@
+Real Rain - what's new
+
+0.3.0
+- Speed-based airflow: with the Realistic or Heavy preset, the force that pushes drops across the
+  windshield follows your airspeed (taxi x1.0, takeoff roll x1.45, climb x1.5, cruise x1.4), eased
+  smoothly and capped at x2.0 so X-Plane's drop simulation stays stable.
+- Settings window (Plugins > Real Rain > Settings window...): live sliders for the speed curve and for
+  drop size, drops landing, rain amount, airflow, friction, streak threshold and refraction.
+- Updates through the Skunkcrafts Updater. Your RealRain.ini is never overwritten by an update.
+
+0.2.0
+- Removes X-Plane 12's "Star Wars" hyperspace rain while you're in the cockpit.
+- Realistic and Heavy presets for X-Plane 12's own windshield rain; X-Plane's values are restored on exit.
+- Reads X-Plane 12's rain datarefs.
