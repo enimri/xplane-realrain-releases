@@ -1,5 +1,12 @@
 Real Rain - what's new
 
+0.7.0
+- Real Rain now does one thing: it removes X-Plane's "Star Wars" (hyperspace) rain in the cockpit.
+  Everything else is gone: the windshield presets and speed-based airflow, the settings window,
+  settings per aircraft, the outside rain and wheel spray sliders and the plugin's own droplets.
+  X-Plane's own rain effects are back to their defaults.
+- Switch it under Plugins > Real Rain, or with the command realrain/toggle_star_wars_rain.
+
 0.6.1
 - Removed Real Rain's raindrop splashes on the ground. X-Plane 12 draws its own ground splashes, so
   the plugin no longer adds a second set. The splash switch and density slider are gone from the
