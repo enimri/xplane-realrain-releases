@@ -1,6 +1,6 @@
 # Real Rain for X-Plane 12
 
-![Real Rain: rain beading and streaming on a cockpit windshield (illustration)](images/realrain-cover.png)
+![Real Rain: X-Plane's "Star Wars" rain streaks next to the same cockpit view with Real Rain (illustration)](images/realrain-cover.png)
 
 Removes X-Plane's "Star Wars" rain. That's all it does.
 
