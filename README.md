@@ -14,16 +14,16 @@ Removes X-Plane's "Star Wars" rain. That's all it does.
 - **Windows, macOS (Intel and Apple Silicon) and Linux.**
 
 ## Install
-1. Download `RealRain-vX.Y.Z.zip` from [Releases](https://github.com/enimri/xplane-realrain-releases/releases).
-2. Unzip it into `X-Plane 12/Resources/plugins/`, so you get:
-   ```
-   plugins/RealRain/64/win.xpl   (Windows)
-   plugins/RealRain/64/mac.xpl   (macOS, Intel and Apple Silicon)
-   plugins/RealRain/64/lin.xpl   (Linux)
-   plugins/RealRain/RealRain.ini
-   plugins/RealRain/skunkcrafts_updater.cfg
-   ```
-   X-Plane picks the right one for your system automatically.
+Download from [Releases](https://github.com/enimri/xplane-realrain-releases/releases/latest):
+
+| System | File | How |
+|---|---|---|
+| Windows | `RealRain-x.y.z-Windows-Setup.exe` | Run it. It finds your X-Plane 12 folder by itself; check it, then click Install. If SmartScreen warns, click **More info**, then **Run anyway**. |
+| macOS | `RealRain-x.y.z-macOS.pkg` | It isn't signed, so right-click it, choose **Open**, then **Open** again. It installs into every X-Plane 12 it finds. |
+| Linux | `RealRain-x.y.z-Linux.tar.gz` | `tar xzf RealRain-*-Linux.tar.gz && cd RealRain-*-Linux && ./install.sh` |
+| Any (manual) | `RealRain-vx.y.z.zip` | Unzip it into `X-Plane 12/Resources/plugins/`, so you get `plugins/RealRain/64/...`. |
+
+The installers keep your `RealRain.ini` when you update.
 
 ## Updates
 Real Rain works with the **[Skunkcrafts Updater](https://forums.x-plane.org/index.php?/forums/topic/292710-skunkcrafts-updater-standalone-client/)**. After installing, it shows up there and updates itself. Your `RealRain.ini` settings are never overwritten by an update.
