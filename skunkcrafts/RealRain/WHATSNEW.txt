@@ -1,5 +1,10 @@
 Real Rain - what's new
 
+0.6.1
+- Removed Real Rain's raindrop splashes on the ground. X-Plane 12 draws its own ground splashes, so
+  the plugin no longer adds a second set. The splash switch and density slider are gone from the
+  settings window. Outside rain visibility and wheel spray stay.
+
 0.6.0
 - Settings per aircraft. In the settings window, "Use own settings for this aircraft" keeps the
   windshield preset, speed-based airflow, speed curve and fine-tune for that aircraft, and Real Rain
